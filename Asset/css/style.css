@@ -1,0 +1,23 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.menubar{
+    width: 100%;
+    height: auto;
+    background-color:lightblue;
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.menubar,a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.menubar,li{
+    list-style-type:none;
+}
